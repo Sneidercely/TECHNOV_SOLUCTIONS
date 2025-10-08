@@ -16,8 +16,8 @@
     <!-- Load fonts style after rendering the layout styles -->
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Roboto:wght@100;200;300;400;500;700;900&display=swap">
     <link rel="stylesheet" href="assets/css/fontawesome.min.css">
-<!--
-    
+    <!--
+
 TemplateMo 559 Zay Shop
 
 https://templatemo.com/tm-559-zay-shop
@@ -62,7 +62,7 @@ https://templatemo.com/tm-559-zay-shop
 
             <div class="align-self-center collapse navbar-collapse flex-fill  d-lg-flex justify-content-lg-between" id="templatemo_main_nav">
                 <div class="flex-fill">
-                    <ul class="nav navbar-nav d-flex justify-content-between mx-lg-auto">
+                    <ul class="nav navbar-nav d-flex justify-content-around mx-lg-auto">
                         <li class="nav-item">
                             <a class="nav-link" href="index.html">Inicio</a>
                         </li>
@@ -93,9 +93,26 @@ https://templatemo.com/tm-559-zay-shop
                         <i class="fa fa-fw fa-cart-arrow-down text-dark mr-1"></i>
                         <span class="position-absolute top-0 left-100 translate-middle badge rounded-pill bg-light text-dark">0</span>
                     </a>
+                    <div class="dropdown">
+                        <a class="btn dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            <i class="fa fa-user"></i>
+                        </a>
+                        <ul class="dropdown-menu dropdown-menu-end">
+                            <li id="adminPanelLink" style="display: none;">
+                                <a class="dropdown-item d-flex align-items-center" href="bill.html">
+                                    <i class="fa fa-cogs me-2"></i> Panel de administración
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center" href="#" onclick="logout()">
+                                    <i class="fa fa-sign-out-alt me-2"></i> Cerrar sesión
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
                 </div>
             </div>
-
         </div>
     </nav>
     <!-- Close Header -->
@@ -140,7 +157,7 @@ https://templatemo.com/tm-559-zay-shop
                                 <p>
                                     Presentamos el iPhone 17 Pro y el iPhone 17 Pro Max. Diseñados de adentro hacia fuera para ser los modelos de iPhone 
                                     más poderosos que existen. La base del nuevo diseño es una estructura unibody de aluminio forjado en caliente que lleva 
-                                    la resistencia, el rendimiento y la batería a nuevas dimensiones.                                                                        
+                                    la resistencia, el rendimiento y la batería a nuevas dimensiones.
                                 </p>
                             </div>
                         </div>
@@ -219,9 +236,9 @@ https://templatemo.com/tm-559-zay-shop
                             <img src="./assets/img/smartv.png" class="card-img-top" alt="...">
                         </a>
                         <div class="card-body">
-                            <ul class="list-unstyled d-flex justify-content-between">                                
+                            <ul class="list-unstyled d-flex justify-content-between">
                             </ul>
-                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Televisores</a>                          
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Televisores</a>
                         </div>
                     </div>
                 </div>
@@ -231,9 +248,9 @@ https://templatemo.com/tm-559-zay-shop
                             <img src="./assets/img/smarthphones.png" class="card-img-top" alt="...">
                         </a>
                         <div class="card-body">
-                            <ul class="list-unstyled d-flex justify-content-between">                                
+                            <ul class="list-unstyled d-flex justify-content-between">
                             </ul>
-                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Smarthphones</a>                          
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Smarthphones</a>
                         </div>
                     </div>
                 </div>
@@ -243,9 +260,9 @@ https://templatemo.com/tm-559-zay-shop
                             <img src="./assets/img/consolas.png" class="card-img-top" alt="...">
                         </a>
                         <div class="card-body">
-                            <ul class="list-unstyled d-flex justify-content-between">                                
+                            <ul class="list-unstyled d-flex justify-content-between">
                             </ul>
-                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Consolas</a>                         
+                            <a href="shop-single.html" class="h2 text-decoration-none text-dark">Consolas</a>
                         </div>
                     </div>
                 </div>
@@ -265,7 +282,7 @@ https://templatemo.com/tm-559-zay-shop
                     <ul class="list-unstyled text-light footer-link-list">
                         <li>
                             <i class="fas fa-map-marker-alt fa-fw"></i>
-                            Calle 11 No 11 - 10 
+                            Calle 11 No 11 - 10
                         </li>
                         <li>
                             <i class="fa fa-phone fa-fw"></i>
@@ -336,6 +353,7 @@ https://templatemo.com/tm-559-zay-shop
     <script src="assets/js/bootstrap.bundle.min.js"></script>
     <script src="assets/js/templatemo.js"></script>
     <script src="assets/js/custom.js"></script>
+    <script src="assets/js/login.js"></script>
     <!-- End Script -->
 </body>
 

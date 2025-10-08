@@ -1,0 +1,44 @@
+[
+    {
+      "marca": "Laptop",
+      "descripcion": "Intel Celeron N4120 16 GB de RAM 64 GB 1 TB cámara web de 720",
+      "st": 40,
+      "precio": 2000
+    },
+    {
+      "marca": "Laptop",
+      "descripcion": "Intel i7 16 GB de RAM 64 GB 1 TB Windows 11",
+      "st": 34,
+      "precio": 2200
+    },
+    {
+      "marca": "PC Ga",
+      "descripcion": "AMD Ryzen 7 7700 GeForce RTX 4070 32GB (16GB*2) DDR5 6000",
+      "st": 12,
+      "precio": 4000
+    },
+    {
+      "marca": "Sillas",
+      "descripcion": "Frassie Silla de juegos con luces LED RGB silla de videojuegos ergonómica",
+      "st": 23,
+      "precio": 1500
+    },
+    {
+      "marca": "Teclad",
+      "descripcion": "Redragon K742 Teclado mecánico inalámbrico",
+      "st": 40,
+      "precio": 250
+    },
+    {
+      "marca": "Mouse",
+      "descripcion": "GravaStar Mercury X Pro",
+      "st": 40,
+      "precio": 200
+    },
+    {
+      "marca": "Monitor",
+      "descripcion": "Pantalla 30” con HDMI 60Hz o 120Hz",
+      "st": 40,
+      "precio": 800
+    }
+  ]

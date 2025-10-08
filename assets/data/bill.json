@@ -1,0 +1,58 @@
+[
+    {
+      "cliente": "Luis Camargo",
+      "servicio": "Laptop HP",
+      "direccion": "calle 90 # sur",
+      "ciudad": "Bogotá",
+      "factura": 2000000,
+      "enviado": true
+    },
+    {
+      "cliente": "Camila Torres",
+      "servicio": "Monitor Asus",
+      "direccion": "Av 40 #80",
+      "ciudad": "Duitama",
+      "factura": 800000,
+      "enviado": true
+    },
+    {
+      "cliente": "Andrea Salazar",
+      "servicio": "Laptop Lenovo",
+      "direccion": "calle 90 # sur",
+      "ciudad": "Cartagena",
+      "factura": 2000000,
+      "enviado": false
+    },
+    {
+      "cliente": "Santiago Molina",
+      "servicio": "Laptop HP",
+      "direccion": "Av 40 #80",
+      "ciudad": "Villavicencio",
+      "factura": 1200000,
+      "enviado": true
+    },
+    {
+      "cliente": "Dina Gutierrez",
+      "servicio": "Laptop HP",
+      "direccion": "calle 90 # sur",
+      "ciudad": "Girardot",
+      "factura": 2000000,
+      "enviado": false
+    },
+    {
+      "cliente": "Anyí Lizeth",
+      "servicio": "PC Gamer",
+      "direccion": "Av 40 #80",
+      "ciudad": "Bogotá",
+      "factura": 4800000,
+      "enviado": true
+    },
+    {
+      "cliente": "Esteban Pérez",
+      "servicio": "PC Gamer",
+      "direccion": "calle 90 # sur",
+      "ciudad": "Bogotá",
+      "factura": 4000000,
+      "enviado": false
+    }
+  ]
